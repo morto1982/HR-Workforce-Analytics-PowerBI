@@ -112,27 +112,19 @@ PhD in Computer Science with over 20 years of professional and academic experien
 ## Dashboard Screenshots
 
 ### 1. Executive Overview
-![Executive Overview](screenshots/01-Executive-Overview.png)
+![Executive Overview](Screenshots/01-Executive-Overview.png)
 
 ### 2. Payroll & Compensation
-![Payroll & Compensation](screenshots/02-Payroll-Compensation.png)
+![Payroll & Compensation](Screenshots/02-Payroll-Compensation.png)
 
 ### 3. Attendance & Leave
-![Attendance & Leave](screenshots/03-Attendance-Leave.png)
+![Attendance & Leave](Screenshots/03-Attendance-Leave.png)
 
 ### 4. Employee Performance
-![Employee Performance](screenshots/04-Employee-Performance.png)
+![Employee Performance](Screenshots/04-Employee-Performance.png)
 
 ### 5. Recruitment Analytics
-![Recruitment Analytics](screenshots/05-Recruitment-Analytics.png)
+![Recruitment Analytics](Screenshots/05-Recruitment-Analytics.png)
 
 ### 6. Training & Development
-![Training & Development](screenshots/06-Training-Development.png)
-
-**LinkedIn:** https://www.linkedin.com/in/dr-murtada-eltaher-2282053b6/
-
-**GitHub:** https://github.com/morto1982
-
-## Project Status
-
-Completed dashboard development — portfolio demonstration project.
+![Training & Development](Screenshots/06-Training-Development.png)
